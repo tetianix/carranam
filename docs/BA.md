@@ -118,7 +118,7 @@ Priority follows MoSCoW: **M** must, **S** should, **C** could.
 | FR-01 | Sign up and sign in (email magic link, Apple or Google) | M |
 | FR-02 | Create a couple: the owner generates an invite code or link | M |
 | FR-03 | Join a couple with a code or link | M |
-| FR-04 | During setup each partner sets their own name, color and a nickname for the other | M |
+| FR-04 | During setup each partner sets their own name and a nickname for the other; the first partner picks a color and the second gets the other one | M |
 | FR-05 | Change the partner's nickname (visible only to the person who set it) | S |
 | FR-06 | Leave a couple, archiving the pet and history | S |
 
