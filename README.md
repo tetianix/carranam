@@ -22,6 +22,7 @@ Every completed task adds a portion to Murzik's bowl. The bowl is split into two
 | Document | Contents |
 |---|---|
 | [Business analysis](docs/BA.md) | Vision, target users, core mechanic, functional requirements, user stories, business rules, data model, MVP scope, risks |
+| [Technical specification](docs/TECH_SPEC.md) | Architecture, stack, database schema and access control, domain logic, API, sync, offline, notifications, testing, milestones |
 | [Design guide](design/DESIGN.md) | Screens, color system, typography, components, character states, icons, app icon |
 | [Interactive prototype](https://claude.ai/artifact/1HPMj4AmYbHgtNn2qLizX4) | Clickable design canvas with all screens (Ukrainian UI) |
 
@@ -30,6 +31,12 @@ Every completed task adds a portion to Murzik's bowl. The bowl is split into two
 ```
 docs/
   BA.md                  Business analysis
+  TECH_SPEC.md           Technical specification
+supabase/
+  migrations/            Database schema, access control and domain functions
+  tests/                 Database test suite (run.sh)
+app/
+  src/features/pet/      Pet logic (mood, perspective hints) with unit tests
 design/
   DESIGN.md              Design guide
   overview.png           Visual summary on one page
@@ -52,7 +59,7 @@ Progressive Web App: a single codebase that installs to the home screen on iOS a
 
 ## Status
 
-Product analysis and design are complete. Development has not started yet.
+Product analysis, technical specification and design are complete. The database layer and the core pet logic have a reference implementation covered by 175 automated checks; the app UI is not built yet.
 
 ## Credits
 
